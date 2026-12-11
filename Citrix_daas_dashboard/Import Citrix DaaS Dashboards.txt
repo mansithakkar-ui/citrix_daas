@@ -1,0 +1,56 @@
+================================================================================
+  IMPORT CITRIX DAAS DASHBOARDS
+  Crest Data Systems -- Citrix DaaS Custom Dasboard
+================================================================================
+
+DASHBOARD FILE INCLUDED
+-------------------------
+  1. crest_data_systems_citrix_daas_connections_and_sessions.json
+       -> Citrix DaaS - Connection & Sessions
+
+--------------------------------------------------------------------------------
+
+STEP 1 -- Log In to Datadog
+-----------------------------
+  Log in to your Datadog account.
+
+
+STEP 2 -- Navigate to Dashboards
+----------------------------------
+  From the left-hand menu, navigate to Dashboards.
+
+
+STEP 3 -- Create a New Dashboard
+----------------------------------
+  Click the "New Dashboard" button in the top-right corner.
+
+
+STEP 4 -- Click on Blank Dashboard
+------------------------------------
+  Select "Blank Dashboard" from the options shown.
+
+
+STEP 5 -- Open Settings
+------------------------
+  Inside the new dashboard, click the gear icon (Settings) in the
+  top-right corner of the editor.
+
+
+STEP 6 -- Import Dashboard JSON
+--------------------------------
+  1. Select "Import dashboard JSON".
+  2. Open the desired JSON file, copy its full contents.
+  3. Paste the contents into the import dialog.
+  4. Click "Yes, Replace".
+
+
+STEP 7 -- Save the Dashboard
+------------------------------
+  Click "Save Changes" to save the imported dashboard.
+
+NOTE
+----
+  Make sure your Datadog account has the necessary permissions to create
+  and edit dashboards.
+
+================================================================================
